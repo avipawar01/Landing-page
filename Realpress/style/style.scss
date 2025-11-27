@@ -1,0 +1,293 @@
+.body{
+    font-family: "Poppins", sans-serif;
+}
+
+.about-pages {
+    transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+    padding: 95px 0px 140px 0px;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+
+    .main-img-box {
+        .img-box {
+            position: relative;
+            z-index: 1;
+
+        }
+
+        .img-box-2 {
+            position: absolute;
+            top: 660px;
+            left: 560px;
+
+        }
+    }
+
+    .right-info {
+        align-content: center;
+
+        .main-box {
+            .main-info-1 {
+                .title {
+                    // font-family: "Poppins", sans-serif;
+                    font-size: 70px;
+                    font-weight: 700;
+                }
+
+                .subtitle {
+                    font-size: 24px;
+                    font-weight: 500;
+                    text-transform: capitalize;
+                    margin-bottom: 0;
+                }
+
+                span {
+                    width: 67px;
+                    height: 12px;
+                    margin: -4px 0px 0px 0px;
+                    display: block;
+                    background-color: orange;
+                }
+            }
+
+            .main-info-2 {
+                max-width: 80%;
+                margin: 25px 0px 30px 0px;
+
+                p {
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: #666;
+                    line-height: 21px;
+                }
+            }
+
+            .main-info-1 {
+
+                .main-logo-img {
+                    display: flex;
+                    align-items: center;
+
+                    img {
+                        width: 58px;
+                        height: 64px;
+                        margin: 0px 30px 20px 0px;
+                    }
+
+                    .title2 {
+                        font-size: 18px;
+                        font-weight: 600;
+                    }
+                }
+            }
+
+
+
+            .explore-about {
+                align-items: center;
+                margin: 30px;
+
+                .main-box-explore {
+                    button {
+                        font-size: 16px;
+                        font-weight: 600;
+                        border-style: solid;
+                        border-width: 3px;
+                        border-color: #178feb;
+                        padding: 15px 40px 15px 40px;
+                        border-radius: 60px;
+                        color: #178feb;
+                        background-color: #FFFFFF;
+
+                        a {
+                            text-decoration: none;
+                            font-size: 18px;
+
+                            img {
+                                width: 20px;
+                            }
+
+                        }
+                    }
+                }
+
+                .query-btn {
+                    margin: 0px -40px;
+
+                    a {
+                        font-size: 16px;
+                        font-weight: 600;
+                        border-style: none;
+                        padding: 15px 0px 15px 0px;
+                        border-radius: 60px 60px 60px 60px;
+                        color: #00000070;
+                        background-color: #FFFFFF00;
+                        align-items: center;
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+
+
+.services-section {
+    background: #10397b;
+    color: #fff;
+    padding: 60px 20px;
+    font-family: "Poppins", sans-serif;
+
+    .section-title {
+        font-size: 36px;
+        font-weight: 600;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .services-container {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+
+        .service-card {
+            background: #ffffff;
+            color: #000;
+            display: flex;
+            align-items: center;
+            padding: 25px;
+            border-radius: 6px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            gap: 20px;
+
+            .icon-circle {
+                width: 110px;
+                height: 60px;
+                background: #1ecdf2;
+                color: #fff;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 600;
+                font-size: 18px;
+            }
+
+            h3 {
+                margin: 0;
+                font-size: 18px;
+                font-weight: 600;
+            }
+
+            p {
+                font-size: 14px;
+                margin-top: 5px;
+                color: #555;
+            }
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .services-section {
+        .section-title {
+            font-size: 26px;
+        }
+
+        .services-container {
+            .service-card {
+                flex-direction: row;
+            }
+        }
+    }
+}
+
+.team-section {
+    text-align: center;
+    padding: 60px 20px;
+    font-family: "Poppins", sans-serif;
+
+    .team-title {
+        font-size: 36px;
+        font-weight: 600;
+        margin-bottom: 40px;
+    }
+
+    .myswiper-1 {
+        height: 400px;
+
+        .team-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            border: 1px solid #eee;
+            transition: 0.3s;
+
+            &:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+            }
+
+            img {
+                width: 140px;
+                height: 140px;
+                border-radius: 50%;
+                object-fit: cover;
+                margin-bottom: 20px;
+            }
+
+            .names {
+                font-size: 18px;
+                font-weight: 500;
+                line-height: 28px;
+                color: #000000;
+                margin-bottom: 4px;
+            }
+
+            .names-2 {
+                font-size: 14px;
+                font-weight: 400;
+                line-height: 24px;
+                color: #b2b2b2;
+                margin-bottom: 10px;
+            }
+
+            .social-icons {
+                margin-top: 20px;
+
+                i {
+                    font-size: 18px;
+                    margin: 0 10px;
+                    cursor: pointer;
+                    color: #777;
+                    transition: 0.3s;
+
+                    &:hover {
+                        color: #0ab3e6;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .team-section {
+        .team-title {
+            font-size: 26px;
+        }
+
+        .team-container {
+            .team-card {
+                img {
+                    width: 120px;
+                    height: 120px;
+                }
+            }
+        }
+    }
+}
